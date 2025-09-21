@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <title>Multiplication Table | Coding Jasim</title>
+</head>
+<body>
+    <div class="container">
+        <section>
+            <h3 id="title" class="centerText">Multiplication Table Builder</h3>
+            <p style="text-align:center;font-size:12px;margin-bottom: 50px;margin-top: -20px;">(get the multiplication table for any digit just by entering the number along with the desired range)</p>
+            <form onsubmit="return false">
+                <div class="form-group">
+                    <div class="col-md-12">
+                        <input style="font-size:12px;" type="number" id="text-Number" class="form-control" min="0"
+                            placeholder="Enter the number which table you want... ">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <div class="col-md-12">
+                        <input style="font-size:12px;" type="number" id="text-Interval" class="form-control" min="0" max="100"
+                            placeholder="The limit or the highest number you desire for your table should be..">
+                        <span class="small" >The highest value in the range is 100, since exceeding this value may cause your browser to crash.</span>
+        
+                    </div>
+                </div>
+                <div id="generate" class="form-group">
+                    <div class="col-md-12">
+                        <input type="submit" id="button-Generate" value="Retrieve Table">
+                    </div>
+                </div>
+                <div id="ans"></div>
+           
+            </form>
+            </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
